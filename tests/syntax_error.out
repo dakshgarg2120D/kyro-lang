@@ -1,0 +1,2 @@
+[line 1, col 5] Syntax error: expected a variable name near '='
+[line 2, col 12] Syntax error: expected an expression near ';'

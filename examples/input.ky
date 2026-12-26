@@ -1,0 +1,5 @@
+print "Enter a number:";
+let n = num(input());
+let sum = 0;
+for (let i = 1; i <= n; i = i + 1) sum = sum + i;
+print "Sum from 1 to " + n + " = " + sum;

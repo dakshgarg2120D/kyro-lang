@@ -1,0 +1,10 @@
+let x = "outer";
+{
+    let x = "inner";
+    print x;
+}
+print x;
+print 2 + 3 * 4 - 10 / 2;
+print (2 + 3) * 4 % 7;
+print null or "default";
+print false and missing;
