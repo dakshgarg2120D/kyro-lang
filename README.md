@@ -52,10 +52,19 @@ Or with CMake:
 Operators, lowest to highest precedence: `=`, `or`, `and`, `== !=`,
 `< <= > >=`, `+ -`, `* / %`, unary `! -`, call and index.
 
-Only `false` and `null` are falsey. `+` joins values if either side is a string.
+`+` joins values if either side is a string.
 
 Built-in functions: `input`, `num`, `str`, `len`, `push`, `pop`, `floor`, `clock`.
+## Truthiness
 
+Only `false` and `null` are falsey. Everything else is truthy, including `0`,
+the empty string `""` and the empty array `[]`.
+
+    if (0) print "yes"; else print "no";    // prints: yes
+
+This differs from C++ and Python, where `0` is false. It is a language design
+choice, similar to Lox. The rule is implemented in `isTruthy()` in
+`src/Value.cpp`.
 ## Design
 
     source -> Lexer -> tokens -> Parser -> AST -> Interpreter + Environment
