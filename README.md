@@ -14,7 +14,22 @@ Or with CMake:
 
     cmake -B build
     cmake --build build
+## Project Structure
 
+    kyro-lang/
+├── src/
+│   ├── main.cpp                        file mode aur REPL
+│   ├── Token.h, Lexer.h, Lexer.cpp     code → tokens
+│   ├── Ast.h, Parser.h, Parser.cpp     tokens → AST
+│   ├── Value.h, Value.cpp              data types
+│   ├── Environment.h                   variables aur scope
+│   ├── Interpreter.h, Interpreter.cpp  execution
+│   └── Error.h                         errors with line/column
+├── examples/   fibonacci.ky, features.ky, input.ky
+├── tests/      .ky programs, .out files, run_tests.sh
+├── CMakeLists.txt
+├── .gitignore
+└── README.md
 ## Run
 
     ./kyro examples/fibonacci.ky    # run a file
