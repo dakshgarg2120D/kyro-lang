@@ -17,6 +17,7 @@ Or with CMake:
 ## Project Structure
 
     kyro-lang/
+```text
 ├── src/
 │   ├── main.cpp                        file mode aur REPL
 │   ├── Token.h, Lexer.h, Lexer.cpp     code → tokens
@@ -30,6 +31,7 @@ Or with CMake:
 ├── CMakeLists.txt
 ├── .gitignore
 └── README.md
+```
 ## Run
 
     ./kyro examples/fibonacci.ky    # run a file
